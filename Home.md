@@ -1,4 +1,4 @@
-Welcome to the Visual-Question-Answering-in-the-Medical-Domain wiki! 
+Welcome to the VQA-of-CT-and-MRI-in-deep-learning wiki! 
 
 In this wiki you will be able to view all files regarding the Final Project of Software Engineering about VQA of CT and MRI in deep-learning
 
